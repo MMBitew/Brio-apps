@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brio Apps - Fun Skills Training for Teens</title>
+    
+    <!-- CSS Modules -->
+    <link rel="stylesheet" href="css/core.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/themes.css">
+</head>
+<body>
+    <div class="app-container" id="appContainer">
+        <!-- Header -->
+        <header class="app-header">
+            <button class="back-button" id="backButton">← Back</button>
+            <div id="headerContent">
+                <h1>🌟 Brio Apps</h1>
+                <p>Fun Skills Training for Teens</p>
+            </div>
+        </header>
+        
+        <!-- Main Content Area -->
+        <main class="main-content" id="mainContent">
+            <!-- Views will be dynamically loaded here -->
+        </main>
+        
+        <!-- Modal Container -->
+        <div id="modalContainer"></div>
+        
+        <!-- Toast Notifications -->
+        <div class="feedback-toast" id="feedbackToast">
+            <span id="toastIcon">✅</span>
+            <span id="toastMessage">Great!</span>
+        </div>
+    </div>
+    
+    <!-- Core JavaScript Modules -->
+    <script src="js/core/state.js"></script>
+    <script src="js/core/gamification.js"></script>
+    <script src="js/core/navigation.js"></script>
+    
+    <!-- Component Modules -->
+    <script src="js/components/modal.js"></script>
+    <script src="js/components/toast.js"></script>
+    <script src="js/components/audio.js"></script>
+    <script src="js/components/settings.js"></script>
+    
+    <!-- View Modules -->
+    <script src="js/views/home.js"></script>
+    <script src="js/views/academic.js"></script>
+    <script src="js/views/skills/note-taking.js"></script>
+    
+    <!-- Main App Controller -->
+    <script src="js/core/app.js"></script>
+</body>
+</html>
