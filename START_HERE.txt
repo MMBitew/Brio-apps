@@ -1,0 +1,29 @@
+🚀 QUICK DEPLOY - CSS ONLY
+
+This package contains ONLY the CSS files for the Duolingo-style redesign.
+
+STEPS:
+1. Open GitHub Desktop
+2. Open your Brio-apps repository
+3. Copy the 'css' folder from this package
+4. Paste into your local Brio-apps folder (overwrite existing css folder)
+5. In GitHub Desktop:
+   - Commit message: "Update to Duolingo colors and styling"
+   - Click "Commit to main"
+   - Click "Push origin"
+6. Wait 30-60 seconds
+7. Visit: https://mmbitew.github.io/Brio-apps/
+8. See the new Duolingo-style colors!
+
+WHAT YOU'LL SEE:
+✅ Duolingo green colors
+✅ New fonts and spacing
+✅ 3D button effects
+✅ Shimmer progress bar
+✅ Sticky top bar
+✅ Mobile-optimized layout
+
+NOTE: Some layout may look different because the JS files haven't been updated yet.
+This is normal! It's just the visual styling update.
+
+Read DEPLOYMENT_GUIDE.md for more details.

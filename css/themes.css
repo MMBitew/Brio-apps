@@ -1,86 +1,51 @@
 /* ============================================
-   BRIO APPS - THEMES
-   Color themes: Power Mode, Chill Vibes, Focus Zone, Party Time
+   BRIO APPS - COLOR THEMES
+   4 themes: Power Mode, Chill Vibes, Focus Zone, Party Time
    ============================================ */
 
-/* Power Mode - Default (Purple) */
-.theme-power {
-    --primary-color: #667eea;
-    --secondary-color: #764ba2;
-    --accent-color: #f093fb;
+/* ============================================
+   POWER MODE (DEFAULT) - Duolingo Green
+   ============================================ */
+body.theme-power,
+body:not([class*="theme-"]) {
+    --primary-color: #58cc02;
+    --primary-dark: #46a302;
+    --primary-light: #89e219;
 }
 
-/* Chill Vibes - Warm & Soft (Orange/Yellow) */
-.theme-chill {
-    --primary-color: #f6ad55;
-    --secondary-color: #ed8936;
-    --accent-color: #fbd38d;
+/* ============================================
+   CHILL VIBES - Warm Orange
+   ============================================ */
+body.theme-chill {
+    --primary-color: #ff9500;
+    --primary-dark: #e67e00;
+    --primary-light: #ffb340;
 }
 
-/* Focus Zone - Calm & Professional (Blue) */
-.theme-focus {
-    --primary-color: #4299e1;
-    --secondary-color: #3182ce;
-    --accent-color: #90cdf4;
+/* ============================================
+   FOCUS ZONE - Cool Blue
+   ============================================ */
+body.theme-focus {
+    --primary-color: #3b82f6;
+    --primary-dark: #2563eb;
+    --primary-light: #60a5fa;
 }
 
-/* Party Time - Playful & Bright (Pink) */
-.theme-party {
-    --primary-color: #ed64a6;
-    --secondary-color: #d53f8c;
-    --accent-color: #fbb6ce;
+/* ============================================
+   PARTY TIME - Deep Pink
+   ============================================ */
+body.theme-party {
+    --primary-color: #d53f8c;
+    --primary-dark: #a5277a;
+    --primary-light: #ed64a6;
 }
 
-/* Theme Preview Circles (for settings selector) */
-.theme-preview {
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    margin: 0 auto 0.75rem;
-}
-
-.theme-power .theme-preview {
-    background: linear-gradient(135deg, #667eea, #764ba2);
-}
-
-.theme-chill .theme-preview {
-    background: linear-gradient(135deg, #f6ad55, #ed8936);
-}
-
-.theme-focus .theme-preview {
-    background: linear-gradient(135deg, #4299e1, #3182ce);
-}
-
-.theme-party .theme-preview {
-    background: linear-gradient(135deg, #ed64a6, #d53f8c);
-}
-
-/* Settings Panel Styles */
-.settings-grid {
-    display: grid;
-    gap: var(--spacing-lg);
-    margin-top: var(--spacing-xl);
-}
-
-.setting-card {
-    background: var(--card-bg);
-    padding: var(--spacing-lg);
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-md);
-}
-
-.setting-card h3 {
-    color: var(--primary-color);
-    font-size: 1.3rem;
-    margin-bottom: var(--spacing-md);
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-}
-
+/* ============================================
+   THEME SELECTOR (Settings)
+   ============================================ */
 .theme-selector {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    grid-template-columns: repeat(2, 1fr);
     gap: var(--spacing-md);
     margin-top: var(--spacing-md);
 }
@@ -91,62 +56,51 @@
     border-radius: var(--radius-md);
     cursor: pointer;
     text-align: center;
-    transition: all var(--transition-base);
-    background: white;
+    transition: all var(--transition-fast);
+    background: var(--bg-card);
 }
 
-.theme-option:hover {
+.theme-option:active {
     transform: translateY(-4px);
-    box-shadow: var(--shadow-md);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
 }
 
 .theme-option.selected {
     border-color: var(--primary-color);
-    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));
+    background: linear-gradient(135deg, rgba(88, 204, 2, 0.05), rgba(137, 226, 25, 0.05));
+}
+
+.theme-preview {
+    width: 60px;
+    height: 60px;
+    border-radius: var(--radius-full);
+    margin: 0 auto var(--spacing-sm);
+}
+
+.theme-power-preview {
+    background: linear-gradient(135deg, #58cc02, #89e219);
+}
+
+.theme-chill-preview {
+    background: linear-gradient(135deg, #ff9500, #ffb340);
+}
+
+.theme-focus-preview {
+    background: linear-gradient(135deg, #3b82f6, #60a5fa);
+}
+
+.theme-party-preview {
+    background: linear-gradient(135deg, #d53f8c, #ed64a6);
 }
 
 .theme-name {
-    font-weight: 600;
+    font-weight: 700;
     font-size: 0.95rem;
-    color: var(--text-color);
+    color: var(--text-primary);
+    margin-bottom: 4px;
 }
 
-/* Voice Selection Grid */
-.voice-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-    gap: var(--spacing-md);
-    margin-top: var(--spacing-md);
-}
-
-.voice-option {
-    padding: var(--spacing-md);
-    border: 2px solid var(--border-color);
-    border-radius: var(--radius-md);
-    cursor: pointer;
-    transition: all var(--transition-base);
-    background: white;
-    text-align: center;
-}
-
-.voice-option:hover {
-    border-color: var(--primary-color);
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-sm);
-}
-
-.voice-option.selected {
-    border-color: var(--primary-color);
-    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));
-}
-
-.voice-name {
-    font-weight: 600;
-    color: var(--primary-color);
-    margin-bottom: 0.25rem;
-}
-
-.voice-description {
-    font-size: 0.85rem;
-    color: #718096;
+.theme-vibe {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
 }
